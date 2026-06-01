@@ -1,73 +1,54 @@
-# React + TypeScript + Vite
+# 🧾 Clarita la cuenta
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+¡Clarita la cuenta! es una aplicación web y móvil diseñada para dividir gastos de forma rápida y sencilla. Ideal para cenas, salidas con amigos o compras compartidas.
 
-Currently, two official plugins are available:
+## ✨ Características
+- 💰 **División Exacta:** Calculá cuánto debe pagar cada uno en segundos.
+- 🍹 **Propinas Personalizadas:** 6 opciones de porcentaje (0%, 5%, 10%, 15%, 20%, 25%).
+- 📱 **Compartir por WhatsApp:** Generá un mensaje automático para avisar a tus amigos.
+- 💾 **Historial Local:** Guardá tus cuentas con categorías (Cena, Almuerzo, etc.).
+- 🌙 **Modo Oscuro:** Interfaz moderna que se adapta a tu preferencia.
+- 🚀 **Multiplataforma:** Web (Vite) y Móvil (Capacitor).
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🛠️ Stack Tecnológico
+- React + TypeScript + Vite
+- Tailwind CSS
+- Capacitor (Android/iOS)
+- LocalStorage para persistencia
 
-## React Compiler
+## 🚀 Inicio Rápido
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Requisitos
+- Node.js (v18+)
+- npm
 
-## Expanding the ESLint configuration
+### Instalación
+1. Clonar el repositorio.
+2. Instalar dependencias:
+   ```bash
+   npm install
+   ```
+3. Correr en modo desarrollo:
+   ```bash
+   npm run dev
+   ```
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+### Generar App Android
+1. Build del proyecto:
+   ```bash
+   npm run build
+   ```
+2. Sincronizar con Capacitor:
+   ```bash
+   npx cap sync
+   ```
+3. Abrir en Android Studio:
+   ```bash
+   npx cap open android
+   ```
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## 🧙‍♂️ Ingeniería
+Desarrollado bajo estándares de **Senior Engineering** con Clean Architecture y gestión de versiones semántica.
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
-
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+---
+*Hecho con ❤️ para que las cuentas siempre estén claritas.*
